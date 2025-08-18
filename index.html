@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify-Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+
+</head>
+
+<body>
+    <div class="conatiner bg-black flex">
+
+        <div class="left  ">
+             <!-- Cross button inside sidebar -->
+  <svg id="menuClose" xmlns="http://www.w3.org/2000/svg" 
+       fill="none" viewBox="0 0 24 24" stroke="white" width="28" height="28"
+       class="close-btn">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+          d="M6 18L18 6M6 6l12 12"/>
+  </svg>
+            <div class="home bg-grey m-1 rounded p1">
+                <div class="logo">
+                    <img src="assests/images/logo.svg" width="40px" alt="logo">
+                </div>
+                <ul>
+                    <li><img src="assests/images/home.svg" width="40px" alt="home">Home</li>
+                    <li><img src="assests/images/search.svg" width="40px" alt="search">Search</li>
+                </ul>
+            </div>
+             <div class="library p-1 bg-grey m-1 rounded">
+                <div class="heading">
+                    <img src="assests/images/playlist.svg" alt="playlist" width="25">
+                    Your Library
+                </div>
+
+                <!-- Song list dynamically injected by JS -->
+                <ul id="songList" class="song-list"></ul>
+
+  <footer class="footer">
+      <div class="footer-links">
+          <a href="#">Legal</a>
+          <a href="#">Safety & Privacy Center</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookies</a>
+          <a href="#">About Ads</a>
+          <a href="#">Accessibility</a>
+      </div>
+
+      <div class="footer-bottom">
+          <a href="#" class="cookie-link">Cookies</a>
+          <button class="language-btn">
+              <span class="globe-icon">🌐</span> English
+          </button>
+      </div>
+  </footer>
+</div>
+
+
+
+
+        </div>
+        <div class="right bg-grey  rounded p1">
+            <div class="header">
+                <div class="nav">
+                    <svg id="menuToggle" xmlns="http://www.w3.org/2000/svg" 
+     fill="none" viewBox="0 0 24 24" stroke="white" width="28" height="28">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+        d="M4 6h16M4 12h16M4 18h16"/>
+</svg>
+
+
+
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#000000"
+                        fill="none">
+                        <path d="M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18" stroke="#ffff"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#000000"
+                        fill="none">
+                        <path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18" stroke="#ffff"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="buttons">
+                    <button class="signup-btn">Sign Up</button>
+                    <button class="login-btn">Log in</button>
+                    <!-- Add inside .buttons -->
+
+                </div>
+            </div>
+            <div class="spotify-playlists">
+                <h2>Trending Songs</h2>
+                <div class="cardcontaniner">
+                    <div class="card">
+                        <img src="assests/images/thodisidaru.webp" alt="">
+                        <h3>Thodi Si Daru</h3>
+                        <p>Ap Dhillon ,Shreya Ghosal</p>
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+                                <circle cx="24" cy="24" r="24" fill="#1fdf64" />
+                                <polygon points="19,15 34,24 19,33" fill="black" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="assests/images/juttimeri.jpg" alt="">
+                        <h3>Jutti Meri</h3>
+                        <p>Neha Bahsin</p>
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+                                <circle cx="24" cy="24" r="24" fill="#1fdf64" />
+                                <polygon points="19,15 34,24 19,33" fill="black" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="assests/images/pardesiya.png"  alt="">
+                        <h3>Pardesiya</h3>
+                        <p>Param Sundri</p>
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+                                <circle cx="24" cy="24" r="24" fill="#1fdf64" />
+                                <polygon points="19,15 34,24 19,33" fill="black" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="assests/images/power.webp" alt="">
+                        <h3>Power</h3>
+                        <p>Rajnikanth</p>
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+                                <circle cx="24" cy="24" r="24" fill="#1fdf64" />
+                                <polygon points="19,15 34,24 19,33" fill="black" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="assests/images/findingher.jpg" alt="">
+                        <h3>Finding Her</h3>
+                        <p>Khushgara</p>
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+                                <circle cx="24" cy="24" r="24" fill="#1fdf64" />
+                                <polygon points="19,15 34,24 19,33" fill="black" />
+                            </svg>
+                        </div>
+                    </div>
+                    <!-- Popular Artists Section -->
+<div class="spotify-artists">
+    <div class="artists-header">
+        <h2>Popular artists</h2>
+        <a href="#" class="show-all">Show all</a>
+    </div>
+
+    <div class="artist-container">
+        <div class="artist-card">
+            <img src="assests/images/pritam.jpg" alt="Pritam">
+            <h3>Pritam</h3>
+            <p>Artist</p>
+        </div>
+        <div class="artist-card">
+            <img src="assests/images/A.R.Rahman.jpg" alt="A.R. Rahman">
+            <h3>A.R. Rahman</h3>
+            <p>Artist</p>
+        </div>
+        <div class="artist-card">
+            <img src="assests/images/ar.jpg" alt="Arijit Singh">
+            <h3>Arijit Singh</h3>
+            <p>Artist</p>
+        </div>
+        <div class="artist-card">
+            <img src="assests/images/sachinjigar.webp" alt="Sachin-Jigar">
+            <h3>Sachin-Jigar</h3>
+            <p>Artist</p>
+        </div>
+        <div class="artist-card">
+            <img src="assests/images/vishalshekhar.webp" alt="Vishal-Shekhar">
+            <h3>Vishal-Shekhar</h3>
+            <p>Artist</p>
+        </div>
+        <div class="artist-card">
+            <img src="assests/images/a.webp" alt="Atif Aslam">
+            <h3>Atif Aslam</h3>
+            <p>Artist</p>
+        </div>
+    </div>
+</div>
+
+                   
+                    <div class="overlay" id="overlay"></div>
+
+
+             <div class="playbar">
+
+    <!-- ✅ Seekbar upar shift kiya -->
+    <div class="seekbar-container">
+        <input type="range" id="seekBar" value="0" min="0" max="100" step="1">
+    </div>
+
+    <div class="songinfo" id="songInfo">Select a song to play</div>
+    
+    <div class="songbuttons">
+        <button id="prevBtn"><img src="assests/images/prevsong.svg" alt="Prev"></button>
+        <button id="playPauseBtn"><img id="playIcon" src="assests/images/play.svg" alt="Play"></button>
+        <button id="nextBtn"><img src="assests/images/next.svg" alt="Next"></button>
+    </div>
+    <div class="volume-container">
+   <!-- Volume Icon (White) -->
+   <svg id="volumeIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="white">
+     <path d="M3 10v4h4l5 5V5l-5 5H3z"/>
+     <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.06c1.48-.74 2.5-2.26 2.5-4.03z"/>
+   </svg>
+
+   <!-- Volume Slider -->
+   <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="0.8">
+</div>
+
+    <div class="songtime" id="songTime">00:00 / 00:00</div>
+</div>
+
+    
+
+    <!-- ✅ Audio Element -->
+    <audio id="audioPlayer"></audio>
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

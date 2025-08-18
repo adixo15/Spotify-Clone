@@ -1,0 +1,863 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 200;
+}
+body{
+    background-color:black;
+    color: white;
+}
+.left{
+    width:25vw;
+}
+.right{
+    width: 75vw;
+    position: relative;
+    margin: 16px 0;
+}
+.home ul li {
+    list-style: none;
+    display: flex;
+    align-items: center; /* vertically center icon and text */
+    gap: 10px;           /* space between icon and text */
+    padding: 10px 0;      /* some breathing space */
+    width: auto;         /* let it fit content */
+}
+.heading{
+    display: flex;
+    align-items: center; /* vertically center icon and text */
+    gap: 10px;           /* space between icon and text */
+    padding: 10px 0;      /* some breathing space */
+    width: auto;  
+}
+/* Library container */
+.library {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Takes full height of parent */
+  background-color: #181818;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Push footer to bottom inside library */
+.library .footer {
+  margin-top: auto; /* Pushes footer down */
+}
+
+/* Footer links */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 15px;
+  background-color: #181818;
+}
+
+.footer-links a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #1db954;
+}
+
+/* Footer bottom section */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  background-color: #181818;
+  border-top: 1px solid #282828;
+}
+
+.footer-bottom .cookie-link {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color 0.2s ease;
+}
+
+.footer-bottom .cookie-link:hover {
+  color: #1db954;
+}
+
+/* Language button */
+.language-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  background: transparent;
+  border: 1px solid #b3b3b3;
+  border-radius: 20px;
+  color: #b3b3b3;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.language-btn:hover {
+  border-color: #1db954;
+  color: #1db954;
+}
+
+.globe-icon {
+  font-size: 14px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #282828;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+.header >*{
+    padding: 20px;
+}
+.spotify-playlists{
+    padding: 16px;
+    min-height: 90vh;
+    
+}
+.spotify-playlists .card{
+    width: 170px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #282828;
+}
+.card > *{
+    padding-top: 10px;
+
+}
+.card img{
+    width: 100%;
+    object-fit:contain ;
+    border-radius: 10px;
+}
+.cardcontaniner {
+    display: flex;
+    gap: 20px;              /* space between cards */
+    flex-wrap: wrap;        /* allows them to stay in a row and only wrap if needed */
+    justify-content: flex-start; 
+    padding: 10px 0;
+    
+    
+}
+
+p{
+    font-size: 14px
+}
+.card {
+    position: relative; /* To position play button inside */
+    overflow: hidden;
+    ;  /* Hide parts going outside */
+}
+.play {
+    position: absolute;
+    bottom: 20px;   /* final position */
+    right: 5px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+.card:hover .play {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* Buttons container */
+.buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* Sign Up Button (Spotify style) */
+.signup-btn {
+  background: transparent;
+  border: none;
+  color: #a7a7a7;  /* light gray like Spotify */
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.signup-btn:hover {
+  color: #ffffff; /* turns white on hover */
+}
+/* Log In Button */
+.login-btn {
+  background: #ffffff;
+  border: none;
+  color: #000000; /* black text */
+  font-size: 16px;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 25px; /* pill shape */
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #f0f0f0; /* light gray on hover */
+}
+.card {
+    width: 180px;
+    background-color: #282828;
+    border-radius: 8px;
+    padding: 10px;
+    flex-shrink: 0;   /* prevents cards from shrinking */
+}
+/* Library Songs List */
+.song-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.song-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #282828;
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.song-list li:hover {
+  background: #333333;
+}
+
+.song-list span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.song-list button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.song-list button svg {
+  width: 20px;
+  height: 20px;
+  fill: #1db954;   /* Spotify green */
+  transition: transform 0.2s;
+}
+
+.song-list button:hover svg {
+  transform: scale(1.2);
+}
+
+/* ✅ Playbar */
+.playbar {
+  position: fixed;
+  bottom: 0;
+  left: 25vw;       /* desktop left sidebar ke liye */
+  width: 70vw;
+  background: #181818;
+  padding: 12px 20px;
+  display: flex;             /* flex layout */
+  justify-content: space-between; /* left | center | right */
+  align-items: center;
+  border-top: 1px solid #282828;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.5);
+  gap: 20px;
+}
+
+.playbar button {
+  background: #1DB954; /* Spotify green */
+  border: none;
+  outline: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  color: white;
+  font-size: 20px;
+}
+.playbar button:hover {
+  background: #1ed760; /* thoda light green hover */
+  transform: scale(1.1); /* thoda bada hover pe */
+  box-shadow: 0 0 15px rgba(29, 185, 84, 0.6);
+}
+.playbar button:active {
+  transform: scale(0.95); /* click pe halka compress */
+}
+.playbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;         /* right side takes remaining space */
+  justify-content: flex-end; /* push volume to extreme right */
+}
+
+.songinfo {
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  flex: 1;  /* takes available space */
+
+}
+
+.songbuttons {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex: 0;  /* fixed width */
+}
+
+.songtime {
+  font-size: 13px;
+  color: #bbb;
+  margin-left: 30px;
+}
+.playbar {
+    background: #121212;
+    padding: 10px;
+    display: flex;
+    flex-direction: column; /* upar se neeche arrange karega */
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.seekbar-container {
+    width: 100%;
+}
+
+#seekBar {
+    -webkit-appearance: none; /* default style hatao */
+    width: 100%;
+    height: 6px;
+    border-radius: 5px;
+    background: #333; /* base track color */
+    outline: none;
+    cursor: pointer;
+}
+
+/* ✅ Track (line part) */
+#seekBar::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 5px;
+    background: #1fdf64; /* Spotify green */
+}
+#seekBar::-moz-range-track {
+    height: 6px;
+    border-radius: 5px;
+    background: #1fdf64;
+}
+
+/* ✅ Thumb (circle) */
+#seekBar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 14px;
+    width: 14px;
+    border-radius: 50%;
+    background: #1fdf64;
+    margin-top: -4px; /* center thumb */
+    transition: 0.3s ease;
+}
+#seekBar::-moz-range-thumb {
+    height: 14px;
+    width: 14px;
+    border-radius: 50%;
+    background: #1fdf64;
+    border: none;
+    transition: 0.3s ease;
+}
+
+/* ✅ Glow effect on hover/touch */
+#seekBar:hover::-webkit-slider-thumb,
+#seekBar:active::-webkit-slider-thumb {
+    box-shadow: 0 0 10px #1fdf64;
+}
+#seekBar:hover::-moz-range-thumb,
+#seekBar:active::-moz-range-thumb {
+    box-shadow: 0 0 10px #1fdf64;
+}
+/* Default: hide hamburger & cross */
+#menuToggle,
+#menuClose {
+  display: none;
+}
+
+/* Show only on mobile/tablet */
+@media (max-width: 1024px) {
+  #menuToggle {
+    display: block;
+  }
+  #menuClose {
+    display: none;
+  }
+
+  /* Jab sidebar open ho to hamburger hide aur cross visible */
+  .menu-open #menuToggle {
+    display: none;
+  }
+  .menu-open #menuClose {
+    display: block;
+  }
+}
+/* ===== Desktop Default ===== */
+.left {
+  width: 25vw;
+  transition: transform 0.3s ease;
+}
+
+/* ===== Mobile/Tablet Sidebar ===== */
+@media (max-width: 1024px) {
+  .left {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 260px;
+    background-color: #181818;
+    transform: translateX(-100%);  /* ❌ by default hide */
+    z-index: 1000;
+    transition: transform 0.3s ease;
+  }
+
+  .left.active {
+    transform: translateX(0);  /* ✅ slide-in */
+  }
+
+  /* Right content full width */
+  .right {
+    width: 100vw;
+    margin-left: 0;
+  }
+
+  /* Dark overlay behind sidebar */
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 999;
+    display: none;
+  }
+  .overlay.show {
+    display: block;
+  }
+}
+/* Cross button style (only mobile/tablet me show karega) */
+.close-btn {
+  display: none; /* desktop pe hidden */
+}
+
+@media (max-width: 1024px) {
+  .close-btn {
+    display: block;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+    z-index: 1100;
+  }
+}
+@media (max-width: 1024px) {
+  .playbar {
+    left: 0;            /* sidebar ke neeche cover ho jaye */
+    width: 100vw;       /* full width */
+    padding: 12px 15px;
+  }
+
+  /* Agar sidebar open hai (class 'active') */
+  .left.active ~ .playbar {
+    /* optional: thoda shift kar sakte ho agar sidebar cover ho raha hai */
+    left: 0;            /* full width remain */
+    width: 100vw;
+  }
+}
+.volume-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Volume icon */
+#volumeIcon {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#volumeIcon:hover {
+    transform: scale(1.2);
+}
+
+/* Volume slider */
+#volumeSlider {
+    -webkit-appearance: none;
+    width: 80px;
+    height: 4px;
+    border-radius: 2px;
+    background: #333;
+    cursor: pointer;
+}
+
+/* Track green */
+#volumeSlider::-webkit-slider-runnable-track {
+    background: linear-gradient(to right, #1DB954 0%, #1DB954 100%);
+    height: 4px;
+    border-radius: 2px;
+}
+#volumeSlider::-moz-range-track {
+    background: linear-gradient(to right, #1DB954 0%, #1DB954 100%);
+    height: 4px;
+    border-radius: 2px;
+}
+
+/* Thumb */
+#volumeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #1DB954;
+    margin-top: -5px;
+    transition: 0.2s;
+}
+#volumeSlider::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #1DB954;
+    border: none;
+    transition: 0.2s;
+}
+#volumeSlider:hover::-webkit-slider-thumb,
+#volumeSlider:active::-webkit-slider-thumb {
+    box-shadow: 0 0 8px #1DB954;
+}
+
+/* Popular Artists Section */
+.spotify-artists {
+    margin-top: 30px;
+}
+
+.artists-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.artists-header h2 {
+    font-size: 22px;
+    color: #fff;
+}
+
+.artists-header .show-all {
+    font-size: 14px;
+    color: #b3b3b3;
+    text-decoration: none;
+}
+
+.artist-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.artist-card {
+    width: 150px;
+    text-align: center;
+    color: #fff;
+}
+
+.artist-card img {
+    width: 100%;
+    border-radius: 50%; /* circle images */
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.artist-card img:hover {
+    transform: scale(1.05);
+}
+
+.artist-card h3 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.artist-card p {
+    font-size: 14px;
+    color: #b3b3b3;
+}
+/* ============================= */
+/* 📱 Mobile & Tablet Responsiveness */
+/* ============================= */
+@media (max-width: 1024px) {
+  /* Sidebar fix */
+  .left {
+    width: 260px;
+  }
+  .right {
+    width: 100vw;
+    padding: 0 10px;
+  }
+
+  /* Cards adjust */
+  .cardcontaniner {
+    justify-content: center;
+  }
+  .card {
+    width: 45%;   /* 2 in a row */
+  }
+
+  /* Artist cards */
+  .artist-container {
+    justify-content: center;
+  }
+  .artist-card {
+    width: 45%;
+  }
+
+  /* Playbar */
+  .playbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .songbuttons {
+    gap: 15px;
+  }
+  .volume-container {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Cards single column */
+  .card {
+    width: 100%;
+  }
+  .artist-card {
+    width: 100%;
+  }
+
+  /* Song list full width */
+  .song-list li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  /* Playbar smaller buttons */
+  .playbar button {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+  }
+  .songinfo {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Header buttons shrink */
+  .signup-btn, .login-btn {
+    font-size: 14px;
+    padding: 6px 14px;
+  }
+
+  /* Song info */
+  .songinfo {
+    font-size: 13px;
+  }
+
+  /* Volume bar smaller */
+  #volumeSlider {
+    width: 60px;
+  }
+
+  /* Cards tighter gap */
+  .cardcontaniner, .artist-container {
+    gap: 10px;
+  }
+}
+/* 📱 iPhone SE / very small screens */
+@media (max-width: 375px) {
+  /* Sidebar */
+  .left {
+    width: 220px; /* smaller sidebar */
+  }
+
+  /* Cards single column, full width */
+  .cardcontaniner {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .card {
+    width: 100%;
+    max-width: 320px; /* keep centered */
+    margin: 0 auto;
+  }
+
+  /* Artist cards */
+  .artist-container {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+  .artist-card {
+    width: 80%; /* not too big */
+  }
+
+  /* Song list */
+  .song-list li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 10px;
+  }
+  .song-list span {
+    font-size: 12px;
+  }
+
+  /* Header buttons smaller */
+  .signup-btn, .login-btn {
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+
+  /* Playbar compact */
+  .playbar {
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px;
+  }
+  .playbar button {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+  .songinfo {
+    font-size: 12px;
+    text-align: center;
+  }
+  .songtime {
+    font-size: 11px;
+    margin-left: 0;
+  }
+
+  /* Volume control smaller */
+  .volume-container {
+    justify-content: center;
+    gap: 5px;
+  }
+  #volumeSlider {
+    width: 50px;
+  }
+}
+
+:root {
+  --bg: #000;
+  --panel: #181818;
+  --card: #282828;
+  --text: #ffffff;
+  --muted: #b3b3b3;
+  --accent: #1db954;
+  --seek-track: #333;
+}
+
+/* Light theme vars */
+:root.light {
+  --bg: #f7f7f7;
+  --panel: #ffffff;
+  --card: #f0f0f0;
+  --text: #111;
+  --muted: #666;
+  --accent: #1db954;
+  --seek-track: #ddd;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color .25s ease, color .25s ease;
+}
+
+/* Playlist active highlight */
+.song-row.active {
+  background: linear-gradient(90deg, rgba(29,185,84,0.12), transparent);
+  border-left: 3px solid var(--accent);
+}
+
+/* Fade animation when switching songs */
+.fade {
+  animation: fadeIn 320ms ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0.4; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Theme toggle button */
+.theme-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: var(--text);
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform .15s ease, background .15s ease;
+}
+.theme-btn:active { transform: scale(0.97); }
+
+/* Improve seekbar look using variables */
+#seekBar::-webkit-slider-runnable-track {
+  background: linear-gradient(to right, var(--accent) 0%, var(--accent) 100%);
+  background-size: 100% 100%;
+}
+#seekBar {
+  background: var(--seek-track);
+}
+
+/* Small responsive nicety: reduce playbar left on narrow desktops */
+@media (min-width: 1025px) and (max-width: 1300px) {
+  .left { width: 22vw; }
+  .playbar { left: 22vw; width: 78vw; }
+}
+.active-song {
+  background-color: #1fdf64;
+  color: black;
+  border-radius: 8px;
+}
+button, .songItem {
+  transition: all 0.3s ease;
+}
+
+button:hover, .songItem:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}

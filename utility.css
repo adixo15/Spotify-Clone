@@ -1,0 +1,36 @@
+.flex{
+    display: flex;
+}
+.justify-centre{
+    justify-content: center;
+}
+.items-centre{
+    align-items: center;
+}
+.border{
+    border: 2px solid black;
+    margin: 3px;
+}
+   .bg-black {
+    background-color: black;
+    color: white;
+    min-height: 100px; /* or whatever height you want */
+    padding: 10px;
+}
+
+.bg-grey{
+    background-color: rgb(24, 24, 24);
+    color: white;
+}
+.m-1{
+    margin:5px;
+}
+.rounded{
+  border-radius: 7px;
+}
+.p-1{
+    padding: 10px;
+}
+.library {
+ min-height: 50vh;
+}

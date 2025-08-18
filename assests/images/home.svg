@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="69" viewBox="0 0 73 69" role="img" aria-label="Home icon">
+  <!-- dark circle background -->
+  <circle cx="34.5" cy="34.5" r="34.5" fill="#2E2E2E"/>
+
+  <!-- white house -->
+  <path fill="#FFFFFF" d="M21 43.5V30.5h-6L34.5 18l19.5 12.5h-6v13H21z"/>
+
+  <!-- doorway cutout -->
+  <rect x="32.5" y="38" width="4" height="6" fill="#2E2E2E"/>
+</svg>

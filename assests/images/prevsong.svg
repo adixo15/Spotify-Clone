@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 48 48">
+  <!-- Black circle -->
+  <circle cx="24" cy="24" r="24" fill="black"/>
+  <!-- Previous icon (two left triangles + bar) -->
+  <polygon points="28,16 18,24 28,32" fill="white"/>
+  <rect x="16" y="16" width="2" height="16" fill="white"/>
+</svg>

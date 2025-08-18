@@ -1,0 +1,8 @@
+<!-- pause.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Green Circle -->
+  <circle cx="24" cy="24" r="24" fill="#1DB954"/>
+  <!-- Pause Bars -->
+  <rect x="16" y="14" width="6" height="20" fill="black" rx="1"/>
+  <rect x="26" y="14" width="6" height="20" fill="black" rx="1"/>
+</svg>
